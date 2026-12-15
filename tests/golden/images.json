@@ -1,0 +1,483 @@
+[
+  {
+    "file": "original_images/roberta_johnson.jpeg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 282,
+    "id": 8,
+    "title": "Roberta Johnson",
+    "width": 300
+  },
+  {
+    "file": "original_images/breads1.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 831,
+    "id": 9,
+    "title": "Breads 1",
+    "width": 1080
+  },
+  {
+    "file": "original_images/breads2.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 1151,
+    "id": 10,
+    "title": "Breads 2",
+    "width": 1080
+  },
+  {
+    "file": "original_images/breads3.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 1080,
+    "id": 11,
+    "title": "Breads 3",
+    "width": 1080
+  },
+  {
+    "file": "original_images/breads4.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 1240,
+    "id": 12,
+    "title": "Breads 4",
+    "width": 1080
+  },
+  {
+    "file": "original_images/bread5.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 600,
+    "id": 14,
+    "title": "Breads 5",
+    "width": 800
+  },
+  {
+    "file": "original_images/bread6.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 756,
+    "id": 15,
+    "title": "Breads 6",
+    "width": 1008
+  },
+  {
+    "file": "original_images/yeast.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 682,
+    "id": 21,
+    "title": "Yeast",
+    "width": 1024
+  },
+  {
+    "file": "original_images/Bedouins_making_bread.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 669,
+    "id": 22,
+    "title": "Bedouins",
+    "width": 1000
+  },
+  {
+    "file": "original_images/Olandshvedebrod_6082070226.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 664,
+    "id": 23,
+    "title": "Ølandshvedebrød",
+    "width": 1000
+  },
+  {
+    "file": "original_images/soda_bread.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 481,
+    "id": 24,
+    "title": "Soda Bread",
+    "width": 733
+  },
+  {
+    "file": "original_images/sliced.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 677,
+    "id": 25,
+    "title": "Sandwich Bread",
+    "width": 1024
+  },
+  {
+    "file": "original_images/Anadama_bread_1.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 800,
+    "id": 26,
+    "title": "Anadama_bread",
+    "width": 1200
+  },
+  {
+    "file": "original_images/Appam_served_with_Coconut_Milk_in_Tamil_Nadu.JPG",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 541,
+    "id": 28,
+    "title": "Appam",
+    "width": 1200
+  },
+  {
+    "file": "original_images/Arepa_asada.JPG",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 900,
+    "id": 29,
+    "title": "Arepa",
+    "width": 1200
+  },
+  {
+    "file": "original_images/Bagel.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 1038,
+    "id": 30,
+    "title": "Bagel",
+    "width": 1200
+  },
+  {
+    "file": "original_images/Baguette_de_pain_WikiCheese_Lausanne.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 583,
+    "id": 31,
+    "title": "Baguette",
+    "width": 1200
+  },
+  {
+    "file": "original_images/Bammies.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 1078,
+    "id": 32,
+    "title": "Bammies",
+    "width": 1200
+  },
+  {
+    "file": "original_images/Bazin.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 900,
+    "id": 33,
+    "title": "Bazin",
+    "width": 1200
+  },
+  {
+    "file": "original_images/Bean-jam-bunanpankatori-cityjapan.JPG",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 640,
+    "id": 34,
+    "title": "Bunanpankatori",
+    "width": 800
+  },
+  {
+    "file": "original_images/Belgische_waffeln.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 910,
+    "id": 35,
+    "title": "Belgian Waffle",
+    "width": 1200
+  },
+  {
+    "file": "original_images/Bolani_Afghan_bread_01.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 960,
+    "id": 36,
+    "title": "Afghan Bolani",
+    "width": 1280
+  },
+  {
+    "file": "original_images/Breads_1.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 796,
+    "id": 37,
+    "title": "Misc Breads",
+    "width": 1200
+  },
+  {
+    "file": "original_images/Sourdough_rye_with_walnuts.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 773,
+    "id": 39,
+    "title": "Rye Bread",
+    "width": 1200
+  },
+  {
+    "file": "original_images/Bhakri_1.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 900,
+    "id": 40,
+    "title": "Bhakri",
+    "width": 1200
+  },
+  {
+    "file": "original_images/sprint_crew.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 750,
+    "id": 41,
+    "title": "Sprint Crew",
+    "width": 1000
+  },
+  {
+    "file": "original_images/bakingsoda.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 678,
+    "id": 42,
+    "title": "Baking Soda",
+    "width": 1024
+  },
+  {
+    "file": "original_images/bostoncream.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 683,
+    "id": 43,
+    "title": "Boston Cream Pie",
+    "width": 1024
+  },
+  {
+    "file": "original_images/aevar-gudmundsson-selfoss.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 932,
+    "id": 44,
+    "title": "Image by Ævar Guðmundsson",
+    "width": 1400
+  },
+  {
+    "file": "original_images/reykjavik-sverrir-thorolfsson.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 971,
+    "id": 45,
+    "title": "Image by Sverrir Thorolfsson",
+    "width": 992
+  },
+  {
+    "file": "original_images/hof-cornell-university-filter.jpg",
+    "focal": [
+      518,
+      248,
+      1031,
+      496
+    ],
+    "height": 948,
+    "id": 46,
+    "title": "Glacier descending near Hof",
+    "width": 1200
+  },
+  {
+    "file": "original_images/vik.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 981,
+    "id": 47,
+    "title": "Old buildings above Vik",
+    "width": 1400
+  },
+  {
+    "file": "original_images/Hofn.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 800,
+    "id": 48,
+    "title": "Höfn from above",
+    "width": 1200
+  },
+  {
+    "file": "original_images/Akranes.jpg",
+    "focal": [
+      578,
+      476,
+      1031,
+      537
+    ],
+    "height": 800,
+    "id": 49,
+    "title": "Akranes",
+    "width": 1200
+  },
+  {
+    "file": "original_images/muddy_waters_hUPkmSW.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 672,
+    "id": 51,
+    "title": "Muddy Waters",
+    "width": 611
+  },
+  {
+    "file": "original_images/olivia_ava.jpeg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 294,
+    "id": 52,
+    "title": "Olivia Ava",
+    "width": 300
+  },
+  {
+    "file": "original_images/lightnin_hopkins.jpg",
+    "focal": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 162,
+    "id": 53,
+    "title": "Lightnin' Hopkins",
+    "width": 150
+  }
+]

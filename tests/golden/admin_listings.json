@@ -1,0 +1,65 @@
+{
+  "base.FooterText": [
+    "Footer text"
+  ],
+  "base.People": [
+    "Lightnin' Hopkins",
+    "Muddy Waters",
+    "Olivia Ava",
+    "Roberta Johnson"
+  ],
+  "breads.BreadIngredient": [
+    "Cinnamon",
+    "Flour",
+    "Salt",
+    "Water",
+    "Yeast"
+  ],
+  "breads.BreadType": [
+    "Buckwheat bread",
+    "Bun",
+    "Cornbread",
+    "Flatbread",
+    "Fruit bread",
+    "Pancake",
+    "Quick or yeast bread",
+    "Rye bread",
+    "Sweet bread",
+    "Sweet bun",
+    "Unleavened Flatbread",
+    "Unleavened bread",
+    "Varies widely",
+    "Various thick, round breads",
+    "Waffle",
+    "Yeast bread",
+    "Yeast bread or unleavened",
+    "asdf"
+  ],
+  "breads.Country": [
+    "Afghanistan",
+    "China",
+    "China (Northwestern Yunnan, Naxi people)",
+    "Egypt",
+    "France",
+    "India\nPakistan",
+    "India (Kerala)\nSri Lanka",
+    "Iran\nAfghanistan (northwestern)",
+    "Ireland",
+    "Italy",
+    "Jamaica",
+    "Japan",
+    "Libya",
+    "North America",
+    "Poland",
+    "Polish/Ashkenazi Jewish",
+    "Portugal (Madeira)",
+    "Scandinavia",
+    "Slovenia",
+    "South America (Northern)",
+    "Tibet (Central)",
+    "Turkey",
+    "United Kingdom (Scotland)",
+    "United Kingdom (Wales)",
+    "United States (New England)"
+  ]
+}

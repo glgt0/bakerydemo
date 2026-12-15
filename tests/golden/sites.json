@@ -1,0 +1,9 @@
+[
+  {
+    "hostname": "127.0.0.1",
+    "is_default_site": true,
+    "port": 8000,
+    "root_page_id": 60,
+    "site_name": "Wagtail Bakery"
+  }
+]

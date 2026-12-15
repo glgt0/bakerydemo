@@ -1,0 +1,242 @@
+[
+  {
+    "id": 60,
+    "live": true,
+    "slug": "home",
+    "title": "Welcome to the Wagtail Bakery!",
+    "type": "base.homepage",
+    "url": "/"
+  },
+  {
+    "id": 3,
+    "live": true,
+    "slug": "breads",
+    "title": "Breads",
+    "type": "breads.breadsindexpage",
+    "url": "/breads/"
+  },
+  {
+    "id": 34,
+    "live": true,
+    "slug": "anadama-bread",
+    "title": "Anadama",
+    "type": "breads.breadpage",
+    "url": "/breads/anadama-bread/"
+  },
+  {
+    "id": 35,
+    "live": true,
+    "slug": "anpan",
+    "title": "Anpan",
+    "type": "breads.breadpage",
+    "url": "/breads/anpan/"
+  },
+  {
+    "id": 36,
+    "live": true,
+    "slug": "appam-hoppers",
+    "title": "Appam",
+    "type": "breads.breadpage",
+    "url": "/breads/appam-hoppers/"
+  },
+  {
+    "id": 37,
+    "live": true,
+    "slug": "arepa",
+    "title": "Arepa",
+    "type": "breads.breadpage",
+    "url": "/breads/arepa/"
+  },
+  {
+    "id": 39,
+    "live": true,
+    "slug": "bagel",
+    "title": "Bagel",
+    "type": "breads.breadpage",
+    "url": "/breads/bagel/"
+  },
+  {
+    "id": 40,
+    "live": true,
+    "slug": "baguette-french-stick-french-bread",
+    "title": "Baguette",
+    "type": "breads.breadpage",
+    "url": "/breads/baguette-french-stick-french-bread/"
+  },
+  {
+    "id": 42,
+    "live": true,
+    "slug": "bammy",
+    "title": "Bammy",
+    "type": "breads.breadpage",
+    "url": "/breads/bammy/"
+  },
+  {
+    "id": 49,
+    "live": true,
+    "slug": "bazin",
+    "title": "Bazin",
+    "type": "breads.breadpage",
+    "url": "/breads/bazin/"
+  },
+  {
+    "id": 53,
+    "live": true,
+    "slug": "bhakri",
+    "title": "Bhakri",
+    "type": "breads.breadpage",
+    "url": "/breads/bhakri/"
+  },
+  {
+    "id": 57,
+    "live": true,
+    "slug": "black-bread",
+    "title": "Black bread",
+    "type": "breads.breadpage",
+    "url": "/breads/black-bread/"
+  },
+  {
+    "id": 59,
+    "live": true,
+    "slug": "bolani",
+    "title": "Bolani",
+    "type": "breads.breadpage",
+    "url": "/breads/bolani/"
+  },
+  {
+    "id": 63,
+    "live": true,
+    "slug": "locations",
+    "title": "Locations",
+    "type": "locations.locationsindexpage",
+    "url": "/locations/"
+  },
+  {
+    "id": 64,
+    "live": true,
+    "slug": "new-york",
+    "title": "Hof",
+    "type": "locations.locationpage",
+    "url": "/locations/new-york/"
+  },
+  {
+    "id": 65,
+    "live": true,
+    "slug": "reykjavik",
+    "title": "Reykjavik",
+    "type": "locations.locationpage",
+    "url": "/locations/reykjavik/"
+  },
+  {
+    "id": 66,
+    "live": true,
+    "slug": "london",
+    "title": "Vik",
+    "type": "locations.locationpage",
+    "url": "/locations/london/"
+  },
+  {
+    "id": 67,
+    "live": true,
+    "slug": "wellington",
+    "title": "Selfoss",
+    "type": "locations.locationpage",
+    "url": "/locations/wellington/"
+  },
+  {
+    "id": 78,
+    "live": true,
+    "slug": "hofn",
+    "title": "Höfn",
+    "type": "locations.locationpage",
+    "url": "/locations/hofn/"
+  },
+  {
+    "id": 79,
+    "live": true,
+    "slug": "akranes",
+    "title": "Akranes",
+    "type": "locations.locationpage",
+    "url": "/locations/akranes/"
+  },
+  {
+    "id": 61,
+    "live": true,
+    "slug": "blog",
+    "title": "Blog",
+    "type": "blog.blogindexpage",
+    "url": "/blog/"
+  },
+  {
+    "id": 62,
+    "live": true,
+    "slug": "wild-yeast",
+    "title": "Tracking Wild Yeast",
+    "type": "blog.blogpage",
+    "url": "/blog/wild-yeast/"
+  },
+  {
+    "id": 68,
+    "live": true,
+    "slug": "bread-circuses",
+    "title": "Bread and Circuses",
+    "type": "blog.blogpage",
+    "url": "/blog/bread-circuses/"
+  },
+  {
+    "id": 72,
+    "live": true,
+    "slug": "icelandic-baking",
+    "title": "The Great Icelandic Baking Show",
+    "type": "blog.blogpage",
+    "url": "/blog/icelandic-baking/"
+  },
+  {
+    "id": 73,
+    "live": true,
+    "slug": "joy-baking-soda",
+    "title": "The Joy of (Baking) Soda",
+    "type": "blog.blogpage",
+    "url": "/blog/joy-baking-soda/"
+  },
+  {
+    "id": 74,
+    "live": true,
+    "slug": "sliced-bread",
+    "title": "The Greatest Thing Since Sliced Bread",
+    "type": "blog.blogpage",
+    "url": "/blog/sliced-bread/"
+  },
+  {
+    "id": 77,
+    "live": true,
+    "slug": "desserts-benefits",
+    "title": "Desserts with Benefits",
+    "type": "blog.blogpage",
+    "url": "/blog/desserts-benefits/"
+  },
+  {
+    "id": 70,
+    "live": true,
+    "slug": "gallery",
+    "title": "Gallery",
+    "type": "base.gallerypage",
+    "url": "/gallery/"
+  },
+  {
+    "id": 69,
+    "live": true,
+    "slug": "contact-us",
+    "title": "Contact Us",
+    "type": "base.formpage",
+    "url": "/contact-us/"
+  },
+  {
+    "id": 76,
+    "live": true,
+    "slug": "about",
+    "title": "About",
+    "type": "base.standardpage",
+    "url": "/about/"
+  }
+]
