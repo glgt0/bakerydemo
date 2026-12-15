@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(tests/**)",
+      "Write(tests/**)",
+      "Bash(git push --force*)",
+      "Bash(git push -f*)",
+      "Bash(rm -rf .venv)",
+      "Bash(rm bakerydemodb.baseline)"
+    ]
+  }
+}
