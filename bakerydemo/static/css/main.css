@@ -1063,3 +1063,11 @@ span.outline {
     float:right;
     width: 50%;
 }
+
+/* Inline SVG icons (replace the FontAwesome icon font) */
+.social-icon {
+    vertical-align: middle;
+}
+.home-icon {
+    vertical-align: -0.125em;
+}

@@ -8,7 +8,7 @@
             {% if ancestors %}
               <ol class="breadcrumb">
 
-                <li><a href="/"><i class="fa fa-home" aria-hidden="true"></i><span class="hidden" aria-hidden="false">Home</span></a></li>
+                <li><a href="/"><svg class="home-icon" viewBox="0 0 16 16" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 1.5L0.5 8.2h2.2V14.5h4v-4h2.6v4h4V8.2h2.2z"/></svg><span class="hidden" aria-hidden="false">Home</span></a></li>
                   {% for ancestor in ancestors|slice:"1:" %}
                     {% if forloop.last %}
                       <li class="active" aria-level="{{ancestors|length}}">
